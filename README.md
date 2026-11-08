@@ -130,7 +130,7 @@ restarting via **Settings → Reload CEFR dataset**.
 python main.py
 ```
 
-Then open <http://127.0.0.1:8000> in your browser.
+Then open <http://127.0.0.1:8643> in your browser.
 
 Auto-reload is disabled by default (`DEBUG = False` in `app/config.py`). Enable
 it there if you're hacking on the backend.
