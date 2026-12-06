@@ -218,10 +218,6 @@ opencode.json
 .vscode
 data/*
 !data/cefr_mega_dataset.csv
-# Local-only project docs
-AGENTS.md
-tech_instructions.md
-user_commands.md
 # Local-only project notes
 AGENTS.md
 .memory/
