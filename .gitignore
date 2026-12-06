@@ -222,3 +222,7 @@ data/*
 AGENTS.md
 tech_instructions.md
 user_commands.md
+# Local-only project notes
+AGENTS.md
+.memory/
+.backup/
